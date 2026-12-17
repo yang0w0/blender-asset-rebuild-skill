@@ -18,6 +18,12 @@ $skill-installer install https://github.com/yang0w0/blender-asset-rebuild-skill/
 
 > 使用 $blender-asset-rebuild 从三组原照重建这个道具。先冻结相机和大形，分离壳面、接缝和洞；保留未用于拟合的独立照片作复验。最终对正面、斜面和侧面逐张提交原图描边、同机位截图和叠图。任何必验项失败就不要发布。
 
+## 整场搭建
+
+[大型场景与舞台搭建](skills/blender-asset-rebuild/references/large-scenes.md)包含分区、俯视布局、纵横剖面、异形屏、变宽延伸台、看台实例和多机位复验。附带的 `review_layout.py` 可比较同坐标系的地标。
+
+> 使用 $blender-asset-rebuild 根据现场图重建体育场演唱会。先给出分区粗模、主台剖面和延伸台平面，用前排及侧看台机位核对遮挡。保留旧版和未确认的尺寸清单。
+
 ## 从参考到交付
 
 | 阶段 | 产物 |
