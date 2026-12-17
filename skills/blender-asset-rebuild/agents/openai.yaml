@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Asset Rebuild"
+  short_description: "用多视角证据建模，逐关核验再交付"
+  default_prompt: "Use $blender-asset-rebuild to rebuild this Blender asset from matched references and validate every applicable release gate."

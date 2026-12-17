@@ -1,6 +1,8 @@
 ---
-name: concert-asset-rebuild
+name: blender-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender. Use for reference research, modeling from photos or dimensions, component proportions, shape and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
+metadata:
+  version: "1.0.0"
 ---
 
 # 通用 Blender 建模与精修
