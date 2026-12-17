@@ -20,9 +20,9 @@ $skill-installer install https://github.com/yang0w0/blender-asset-rebuild-skill/
 
 ## 整场搭建
 
-[大型场景与舞台搭建](skills/blender-asset-rebuild/references/large-scenes.md)包含分区、俯视布局、纵横剖面、异形屏、变宽延伸台、看台实例和多机位复验。附带的 `review_layout.py` 可比较同坐标系的地标。
+[多区域场景搭建](skills/blender-asset-rebuild/references/large-scenes.md)包含分区、俯视布局、纵横剖面、曲面或变宽区域、重复单元和多机位复验。附带的 `review_layout.py` 可比较同坐标系的地标。
 
-> 使用 $blender-asset-rebuild 根据现场图重建体育场演唱会。先给出分区粗模、主台剖面和延伸台平面，用前排及侧看台机位核对遮挡。保留旧版和未确认的尺寸清单。
+> 使用 $blender-asset-rebuild 根据现场图重建多区域场景。先给出分区粗模、关键截面和相邻区域平面，用不同方向和高度的机位核对遮挡。保留旧版和未确认的尺寸清单。
 
 ## 已有模型精修
 
