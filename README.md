@@ -24,6 +24,10 @@ $skill-installer install https://github.com/yang0w0/blender-asset-rebuild-skill/
 
 > 使用 $blender-asset-rebuild 根据现场图重建体育场演唱会。先给出分区粗模、主台剖面和延伸台平面，用前排及侧看台机位核对遮挡。保留旧版和未确认的尺寸清单。
 
+## 已有模型精修
+
+从零建造与已有模型精修各有入口。精修锁定旧版、范围与机位，不重做无关区域；原图细化、局部与邻件比例、多角度叠图和逐关验收照常进行。见[现有模型精修流程](skills/blender-asset-rebuild/references/revision-workflow.md)。
+
 ## 从参考到交付
 
 | 阶段 | 产物 |
