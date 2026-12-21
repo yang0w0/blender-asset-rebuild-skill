@@ -2,12 +2,12 @@
 name: blender-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, component proportions, shape and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.2.14"
+  version: "1.2.15"
 ---
 
 # 通用 Blender 建模与精修
 
-**角色与玩偶。** 做新玩偶或精修现有角色，先走[实物版本、配饰与多视角精修](references/character-reference-workflow.md)：区分目标原版和临时造型，实拍优先，手绘只补盲区；去饰后复验新露出的接口，再交对应版本的正、侧、背图。 新建或精修涉及头身比例、软连接或落地部件时，必须走[角色体块、软连接与接地复核](references/character-form-junctions.md)。先用裸模核比例、截面和接地，再加绒毛；微调尺寸时保留已确认的接合点，只动本轮范围。颜色调整不能代替厚度调整。
+**角色与玩偶。** 做新玩偶或精修现有角色，先走[实物版本、配饰与多视角精修](references/character-reference-workflow.md)：区分目标原版和临时造型，实拍优先，手绘只补盲区；去饰后复验新露出的接口，再交对应版本的正、侧、背图。 新建或精修涉及头身比例、软连接或落地部件时，必须走[角色体块、软连接与接地复核](references/character-form-junctions.md)。先用裸模核比例、截面和接地，再加绒毛；微调尺寸时保留已确认的接合点，只动本轮范围。颜色调整不能代替厚度调整。 整体比例失衡时，用[宽度曲线与留白分开核对](references/character-form-junctions.md#整体比例失衡宽度曲线与留白分开核对)区分大形、遮挡和材质。
 
 单体、角色、道具和场景共用同一套证据与[九关验收](references/release-gates.md)。按任务范围选入口；**分开的是施工起点，不是验收标准**。
 
