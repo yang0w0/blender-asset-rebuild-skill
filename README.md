@@ -26,7 +26,7 @@ $skill-installer install https://github.com/yang0w0/blender-asset-rebuild-skill/
 
 ## 已有模型精修
 
-从零建造与已有模型精修各有入口。精修锁定旧版、范围与机位，不重做无关区域；原图细化、局部与邻件比例、多角度叠图和逐关验收照常进行。见[现有模型精修流程](skills/blender-asset-rebuild/references/revision-workflow.md)。
+从零建造与已有模型精修各有入口。精修锁定旧版、范围与机位，不重做无关区域；原图细化、局部与邻件比例、多角度叠图和逐关验收照常进行。每次修改都必须重新核对整体、分件及跨分件比例，并在复开最终版后实测。[比例回归关卡](skills/blender-asset-rebuild/references/proportion-regression.md)进入自动验收。见[现有模型精修流程](skills/blender-asset-rebuild/references/revision-workflow.md)。
 
 ## 从参考到交付
 
